@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Growth Intelligence</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d19;
+  color: white;
+}
+
+header {
+  padding: 22px;
+  background: #111a2b;
+  border-bottom: 1px solid #26344b;
+}
+
+.logo {
+  color: #8290ff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #9ba8bd;
+  margin-bottom: 25px;
+}
+
+.panel {
+  background: #111a2b;
+  padding: 22px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #26344b;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 15px 0;
+  background: #080d19;
+  border: 1px solid #34445e;
+  border-radius: 8px;
+  color: white;
+}
+
+button {
+  padding: 14px 20px;
+  background: #6679ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card, .feature {
+  background: #111a2b;
+  padding: 20px;
+  border: 1px solid #26344b;
+  border-radius: 12px;
+}
+
+.card p, .feature p {
+  color: #9ba8bd;
+  margin-bottom: 12px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+#result {
+  margin-top: 15px;
+  color: #aabaff;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #75829a;
+}
+
+@media(max-width:600px) {
+  .cards, .features {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">GROWTH INTELLIGENCE</div>
+</header>
+
+<main>
+
+<h1>Creator Growth Dashboard</h1>
+<p class="subtitle">
+Understand your channel. Discover opportunities. Grow smarter.
+</p>
+
+<section class="panel">
+<h2>YouTube Channel Analysis</h2>
+
+<input
+id="channel"
+type="text"
+placeholder="Enter your YouTube channel URL"
+>
+
+<button onclick="analyze()">
+Analyze Channel →
+</button>
+
+<div id="result"></div>
+</section>
+
+<div class="cards">
+
+<div class="card">
+<p>Subscribers</p>
+<h2>--</h2>
+</div>
+
+<div class="card">
+<p>Total Views</p>
+<h2>--</h2>
+</div>
+
+<div class="card">
+<p>Growth Status</p>
+<h2 style="color:#4adea0">Ready</h2>
+</div>
+
+</div>
+
+<section class="panel">
+<h2>Growth Intelligence Tools</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>📊 Channel Analysis</h3>
+<p>Understand your channel performance.</p>
+</div>
+
+<div class="feature">
+<h3>🎯 Content Intelligence</h3>
+<p>Discover your best-performing content.</p>
+</div>
+
+<div class="feature">
+<h3>🚀 Growth Suggestions</h3>
+<p>Find ways to improve your channel.</p>
+</div>
+
+<div class="feature">
+<h3>🔍 Competitor Research</h3>
+<p>Learn from public competitor content.</p>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+© 2026 AI Growth Intelligence
+</footer>
+
+<script>
+function analyze() {
+  const url = document.getElementById("channel").value.trim();
+  const result = document.getElementById("result");
+
+  if (!url) {
+    result.textContent = "Please enter your YouTube channel URL.";
+    return;
+  }
+
+  if (!url.includes("youtube.com")) {
+    result.textContent = "Please enter a valid YouTube channel URL.";
+    return;
+  }
+
+  result.textContent =
+    "Channel URL received! Live analysis will be added soon.";
+}
+</script>
+
+</body>
+</html>
